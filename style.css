@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    overflow: hidden;
+}
+
+/* Floating doodle hearts */
+
+.heart {
+    position: absolute;
+    color: #ff4d6d;
+    font-size: 24px;
+    animation: float 6s infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* Main Card */
+
+.container {
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: auto;
+    width: 80%;
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Title */
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #ff3366;
+}
+
+/* Buttons */
+
+button {
+    padding: 12px 22px;
+    margin: 10px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    background: #ff4d6d;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #ff1e4d;
+}
+
+/* Hidden */
+
+.hidden {
+    display: none;
+}
+.memory {
+    background: rgba(255,255,255,0.3);
+    padding: 12px;
+    margin: 10px;
+    border-radius: 15px;
+    font-size: 15px;
+    backdrop-filter: blur(5px);
+}
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.polaroid {
+    background: white;
+    padding: 10px 10px 20px;
+    width: 120px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transform: rotate(-3deg);
+    transition: 0.3s;
+}
+
+.polaroid:nth-child(2) { transform: rotate(4deg); }
+.polaroid:nth-child(3) { transform: rotate(-6deg); }
+.polaroid:nth-child(4) { transform: rotate(5deg); }
+.polaroid:nth-child(5) { transform: rotate(-2deg); }
+.polaroid:nth-child(6) { transform: rotate(3deg); }
+.polaroid:nth-child(7) { transform: rotate(-4deg); }
+
+.polaroid img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.polaroid p {
+    font-family: 'Pacifico', cursive;
+    font-size: 14px;
+    color: #ff3366;
+    margin-top: 8px;
+}
+
+.polaroid:hover {
+    transform: scale(1.15) rotate(0deg);
+    z-index: 2;
+}

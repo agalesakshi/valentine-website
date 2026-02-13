@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Will You Be My Valentine? 💘</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Cute Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div class="heart" style="left:10%;">❤️</div>
+<div class="heart" style="left:30%; animation-delay:2s;">💖</div>
+<div class="heart" style="left:50%; animation-delay:4s;">💘</div>
+<div class="heart" style="left:70%; animation-delay:1s;">💕</div>
+<div class="heart" style="left:90%; animation-delay:3s;">💞</div>
+
+<div class="container">
+
+    <h2>💌 Secret Love Portal 💌</h2>
+    <h1 id="title">Loading the love of my life... 💖</h1>
+
+    <!-- Start Page -->
+    <div id="startPage">
+        <button onclick="startLove()">Accept Your Destiny 💌</button>
+    </div>
+
+    <!-- Question Page -->
+    <div id="questionPage" class="hidden">
+        <h1>Will You Be My Valentine? ❤️</h1>
+        <button id="yesBtn" onclick="yesClicked()">YES 😍</button>
+        <button id="noBtn" onmouseover="moveNo()">NO 😭</button>
+    </div>
+
+    <!-- Memories Page -->
+    <div id="memoriesPage" class="hidden">
+        <h1>Our Cute Little Memories 💭</h1>
+
+        <div class="memory">🌸 The day I started smiling at my phone like an idiot</div>
+        <div class="memory">🍕 The day sharing food became important</div>
+        <div class="memory">🌙 The night sleep lost importance</div>
+        <div class="memory">📱 The chats that made my day</div>
+
+        <button onclick="showFinal()">Continue 💌</button>
+    </div>
+
+    <!-- Polaroid Photo Page -->
+    <div id="photoPage" class="hidden">
+        <h1>Our Photo Memories 📸</h1>
+
+        <div class="photo-gallery">
+
+            <div class="polaroid">
+                <img src="image1 (1).jpeg">
+                <p>The day I smiled too much</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image2.jpeg">
+                <p>My favorite memory</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image3.jpeg">
+                <p>The day became special</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image4.jpeg">
+                <p>Us being us</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image5.jpeg">
+                <p>That cute moment</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image6.jpeg">
+                <p>Unplanned happiness</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image7.jpeg">
+                <p>Forever favorite 💖</p>
+            </div>
+
+        </div>
+
+        <button onclick="showEnd()">Final Surprise 💍</button>
+    </div>
+
+    <!-- Final Page -->
+    <div id="finalPage" class="hidden">
+        <h1>You are now legally stuck with me 💍</h1>
+        <p>Love Match = 9999% ❤️</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
